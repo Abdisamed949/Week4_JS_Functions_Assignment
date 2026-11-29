@@ -1,53 +1,44 @@
 
 /* ==========================================
-   Week 5 - Arrays & Objects
+   Week 4 - Functions & Git
    ========================================== */
 
 
-/* Task 1: Array Basics */
+/* Task 1: Greet User */
 
-const fruits = ["apple", "banana", "orange"];
+function greetUser(name) {
+    return "Hello, " + name + "!";
+}
 
-fruits.push("mango");
-
-fruits.shift();
-
-console.log(fruits);
-console.log(fruits.length);
+console.log(greetUser("Fatuma"));
+console.log(greetUser("Asha"));
 
 
-/* Task 2: forEach Loop */
+/* Task 2: Tip Calculator */
 
-const cities = ["Mogadishu", "Hargeisa", "Bosaso", "Garowe"];
+function calculateTip(bill, tipPercent) {
+    return bill * (tipPercent / 100);
+}
 
-cities.forEach(function(city, index) {
-    console.log((index + 1) + ". " + city);
-});
-
-
-/* Task 3: Build an Object */
-
-const student = {
-    name: "Madoobe",
-    age: 22,
-    isEnrolled: true
-};
-
-console.log(student.name);
-
-student.age = student.age + 1;
-
-console.log(student);
+console.log(calculateTip(50, 20));
+console.log(calculateTip(80, 15));
 
 
-/* Task 4: Array of Objects */
+/* Task 3: Celsius to Fahrenheit */
 
-const students = [
-    { name: "Fatuma", score: 92 },
-    { name: "Asha", score: 68 },
-    { name: "Khadija", score: 85 }
-];
+function celsiusToFahrenheit(c) {
+    return (c * 9) / 5 + 32;
+}
 
-students.forEach(function(student) {
-    console.log(student.name + " scored " + student.score);
-});
+console.log(celsiusToFahrenheit(0));
+console.log(celsiusToFahrenheit(100));
+console.log(celsiusToFahrenheit(25));
+
+
+/* Task 4: Is Adult? */
+
+const isAdult = (age) => age >= 18;
+
+console.log(isAdult(20));
+console.log(isAdult(15));
+console.log(isAdult(18));
